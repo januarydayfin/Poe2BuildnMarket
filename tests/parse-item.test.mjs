@@ -85,10 +85,7 @@ Expert Altar Robe
 Armour: 420 (augmented)
 Energy Shield: 260 (augmented)
 --------
-Requirements:
-Level: 65
-Str: 110
-Int: 80
+Requires: Level 65, 110 Str, 80 Int
 --------
 Item Level: 80
 --------
@@ -103,4 +100,56 @@ Item Level: 80
   assert.deepEqual(item.requirements, { level: 65, str: 110, dex: null, int: 80 });
   assert.equal(item.itemLevel, 80);
   assert.equal(item.explicits.length, 3);
+});
+
+test('parseClipboardItem handles separate Fire/Cold/Lightning weapon damage, colon-less flask lines, standalone Desecrated, and PoB2 BasePercentile headers', () => {
+  const eleWeapon = `Item Class: Bows
+Rarity: Rare
+Storm Song
+Expert Dualstring Bow
+--------
+Quality: +20% (augmented)
+Physical Damage: 100-200 (augmented)
+Fire Damage: 20-40 (augmented)
+Cold Damage: 30-50 (augmented)
+Lightning Damage: 10-90 (augmented)
+Attacks per Second: 1.50 (augmented)
+--------
+Requires: Level 70, 140 Dex
+--------
+Item Level: 81
+--------
+Desecrated
+--------
++2 to Level of all Projectile Skills`;
+
+  const w = parseClipboardItem(eleWeapon);
+  assert.equal(w.quality, 20);
+  assert.deepEqual(w.requirements, { level: 70, str: null, dex: 140, int: null });
+  assert.deepEqual(w.dps, { physical: 225, elemental: 180, chaos: 0, total: 405 });
+  assert.equal(w.flags.desecrated, true);
+  assert.deepEqual(w.explicits, ['+2 to Level of all Projectile Skills']);
+
+  const pobXmlItem = `Rarity: RARE
+Iron Fortress
+Expert Plate
+Armour: 850
+ArmourBasePercentile: 0.85
+League: Conquerors of Wraeclast
+Item Level: 82
+LevelReq: 72
+Quality: 20
+Sockets: S S
+Implicits: 1
++20 to maximum Life
++110 to maximum Life
+Desecrated`;
+
+  const p = parseClipboardItem(pobXmlItem);
+  assert.equal(p.itemLevel, 82);
+  assert.equal(p.requirements.level, 72);
+  assert.equal(p.properties.armour, 850);
+  assert.deepEqual(p.implicits, ['+20 to maximum Life']);
+  assert.deepEqual(p.explicits, ['+110 to maximum Life']);
+  assert.equal(p.flags.desecrated, true);
 });

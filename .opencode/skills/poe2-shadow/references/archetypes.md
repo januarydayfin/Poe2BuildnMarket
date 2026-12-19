@@ -10,7 +10,7 @@
 
 ## Проверенные семьи оружия и камней
 - Оружие: **Trap Tool / Dagger + Focus/Shield** (для Infiltrator Traps и Dagger Shadow leveling; проверять точные `weaponRequirements` каждого камня через `node scripts/lookup.mjs gem`).
-- Типичные скиллы (проверять теги и совместимость через `node scripts/lookup.mjs gem` / `compat`): `Freezing Trap`, `Shrapnel Trap`, `Dart Trap`, кинжальные атаки и защитные persistent-баффы (`Wind Dancer`, `Ghost Dance` и др.).
+- Типичные скиллы (проверять теги и совместимость через `node scripts/lookup.mjs gem` / `compat`): `Freezing Trap`, `Shrapnel Trap`, `Dart Traps`, кинжальные атаки и защитные persistent-баффы (`Wind Dancer`, `Ghost Dance` и др.).
 
 ## Прогрессия по этапам
 - **Кампания:** Dagger Shadow leveling или ранний переход в Traps; фокус на свежее оружие/Trap-инструмент, Movement Speed и базовые резисты.

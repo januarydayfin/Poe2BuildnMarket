@@ -143,28 +143,37 @@ test('runSync populates data/generated, manifest, and references while preservin
   }
 });
 
-test('runSync preserves valid cached meta files on partial network failure (HTTP 503)', async () => {
+test('runSync preserves valid cached meta files, meta.md timestamp, pobRelease, and uniques on partial network failure', async () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'poe2-sync-fail-'));
   try {
     await runSync({ rootDir: tmp, fetchFn: makeMockFetch({ failMeta: false }), logger: () => {} });
-    const metaBefore = fs.readFileSync(
-      path.join(tmp, '.opencode', 'skills', 'poe2-warrior', 'references', 'meta.md'),
-      'utf8',
-    );
+    const metaPath = path.join(tmp, '.opencode', 'skills', 'poe2-warrior', 'references', 'meta.md');
+    fs.writeFileSync(metaPath, fs.readFileSync(metaPath, 'utf8').replace(/\d{4}-\d{2}-\d{2}/, '2026-01-01'));
+    const metaBefore = fs.readFileSync(metaPath, 'utf8');
     const guidesBefore = fs.readFileSync(path.join(tmp, 'data', 'generated', 'meta-guides.json'), 'utf8');
+    const uniquesBefore = fs.readFileSync(path.join(tmp, 'data', 'generated', 'uniques.json'), 'utf8');
 
-    const report2 = await runSync({ rootDir: tmp, fetchFn: makeMockFetch({ failMeta: true }), logger: () => {} });
+    const baseFailFetch = makeMockFetch({ failMeta: true });
+    const partialFailFetch = async (url, opts) => {
+      if (url.includes('releases/latest')) return { ok: false, status: 403, text: async () => 'rate limit', json: async () => ({}) };
+      if (url.includes('contents/src/Data/Uniques')) {
+        return { ok: true, status: 200, text: async () => JSON.stringify([{ name: 'amulet.lua', type: 'file' }, { name: 'ring.lua', type: 'file' }]) };
+      }
+      if (url.includes('Uniques/ring.lua')) return { ok: false, status: 503, text: async () => 'err', json: async () => ({}) };
+      return baseFailFetch(url, opts);
+    };
+
+    const report2 = await runSync({ rootDir: tmp, fetchFn: partialFailFetch, logger: () => {} });
     assert.ok(report2.warnings.some((w) => /maxroll/i.test(w)));
     assert.ok(report2.warnings.some((w) => /poe\.ninja/i.test(w)));
+    assert.equal(report2.pobRelease, 'v0.26.0', 'cached pobRelease should be preserved on release lookup failure');
 
-    const metaAfter = fs.readFileSync(
-      path.join(tmp, '.opencode', 'skills', 'poe2-warrior', 'references', 'meta.md'),
-      'utf8',
-    );
+    const metaAfter = fs.readFileSync(metaPath, 'utf8');
     const guidesAfter = fs.readFileSync(path.join(tmp, 'data', 'generated', 'meta-guides.json'), 'utf8');
+    const uniquesAfter = fs.readFileSync(path.join(tmp, 'data', 'generated', 'uniques.json'), 'utf8');
     assert.equal(guidesAfter, guidesBefore);
-    assert.ok(metaAfter.includes('earthshatter-titan-build-guide'));
-    assert.ok(metaBefore.includes('earthshatter-titan-build-guide'));
+    assert.equal(metaAfter, metaBefore, 'stale meta.md should not have its date rewritten when both meta sources fail');
+    assert.equal(uniquesAfter, uniquesBefore, 'cached uniques.json should not be truncated on partial unique file failure');
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
   }

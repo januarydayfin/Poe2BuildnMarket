@@ -39,6 +39,7 @@ export function parseTreeJson(treeObj) {
       id: key,
       name: node.name ?? '',
       kind,
+      isNotable: Boolean(node.isNotable),
       ascendancy: node.ascendancyName ?? null,
       stats: Array.isArray(node.stats) ? node.stats : [],
     };

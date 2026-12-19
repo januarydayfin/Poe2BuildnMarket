@@ -8,12 +8,9 @@
 
 ### Ключевые ноды возвышения
 
-- **Additional Power Charge Chance** (id `36643`): 10% chance when you gain a Power Charge to gain an additional Power Charge
-- **Evasion and Energy Shield** (id `52295`): 15% increased Evasion Rating; 15% increased maximum Energy Shield
 - **Hollow Focus Technique** (id `19370`): Grants Skill: Hollow Focus
 - **Hollow Form Technique** (id `1739`): Grants Skill: Hollow Form
 - **Hollow Resonance Technique** (id `17356`): Grants Skill: Hollow Resonance
-- **Immobilisation Buildup** (id `37604`): 20% increased Immobilisation Buildup
 - **Martial Adept** (id `41751`): When you gain Combo, gain an additional Combo; -0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills
 - **Martial Master** (id `61586`): Skills can build and retain Combo regardless of Weapon Set; Gain Combo from all Attack Hits
 - **Runic Meridians** (id `39552`): Can tattoo Runes onto your body, gaining; additional Rune-only sockets:; 1 Helmet socket; 2 Body Armour sockets; 1 Gloves socket; 1 Boots socket
@@ -22,9 +19,12 @@
 
 ### Малые проходные ноды
 
+- **Additional Power Charge Chance**: 10% chance when you gain a Power Charge to gain an additional Power Charge
 - **Area of Effect**: 8% increased Area of Effect
 - **Attack Speed**: 4% increased Attack Speed
 - **Attributes**: +5 to all Attributes
+- **Evasion and Energy Shield**: 15% increased Evasion Rating; 15% increased maximum Energy Shield
+- **Immobilisation Buildup**: 20% increased Immobilisation Buildup
 
 ## Invoker
 
@@ -33,23 +33,23 @@
 - **...and I Shall Rage** (id `64031`): Grants Skill: Unbound Avatar
 - **...and Protect me from Harm** (id `65173`): Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating; 25% less Evasion Rating
 - **...and Scatter Them to the Winds** (id `52448`): Trigger Elemental Expression on Melee Critical Hit; Grants Skill: Elemental Expression
-- **Chill Effect** (id `25434`): 15% increased Magnitude of Chill you inflict
-- **Evasion and Energy Shield** (id `23415`): 15% increased Evasion Rating; 15% increased maximum Energy Shield
 - **Faith is a Choice** (id `12876`): Grants Skill: Meditate
 - **I am the Blizzard...** (id `23587`): Gain 15% of Damage as Extra Cold Damage; On Freezing Enemies create Chilled Ground
 - **I am the Thunder...** (id `7621`): Gain 15% of Damage as Extra Lightning Damage; 25% chance on Shocking Enemies to created Shocked Ground
 - **Lead me through Grace...** (id `8143`): +1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour; +1 to Spirit for every 20 Evasion Rating on Equipped Body Armour; Cannot gain Spirit from Equipment
-- **Shock Effect** (id `17268`): 15% increased Magnitude of Shock you inflict
 - **Sunder my Enemies...** (id `63713`): Critical Hits ignore non-negative Enemy Monster Elemental Resistances
 - **The Soul Springs Eternal** (id `63236`): Meta Skills gain 35% more Energy; Meta Skills have 50% increased Reservation Efficiency
-- **Triggered Spell Damage** (id `13065`): Triggered Spells deal 16% increased Spell Damage
 
 ### Малые проходные ноды
 
+- **Chill Effect**: 15% increased Magnitude of Chill you inflict
 - **Critical Damage**: 20% increased Critical Damage Bonus
 - **Elemental Damage**: 12% increased Elemental Damage
 - **Energy Shield Recharge Rate**: 20% increased Energy Shield Recharge Rate
 - **Evasion**: 20% increased Evasion Rating
+- **Evasion and Energy Shield**: 15% increased Evasion Rating; 15% increased maximum Energy Shield
+- **Shock Effect**: 15% increased Magnitude of Shock you inflict
+- **Triggered Spell Damage**: Triggered Spells deal 16% increased Spell Damage
 
 ## Acolyte of Chayula
 
@@ -57,10 +57,8 @@
 
 - **Archon of Chayula** (id `34567`): Grants Skill: Archon of Chayula
 - **Chayula's Gift** (id `59759`): +10% to Maximum Chaos Resistance; 20% of Physical Damage taken as Chaos Damage; Chaos Resistance is doubled
-- **Damage as Chaos** (id `25885`): Gain 4% of Damage as Extra Chaos Damage
 - **Grasp of the Void** (id `31116`): Grants Skill: Void Illusion
 - **Herald of the Dreamer** (id `34817`): Grants Skill: Herald of Chayula
-- **Leech** (id `36788`): 11% increased amount of Life Leeched; 11% increased amount of Mana Leeched
 - **Lucid Dreaming** (id `52395`): Remnants you create have 50% increased effect; Remnants can be collected from 50% further away
 - **Order of the Keepers** (id `18826`): Grants Skill: Keeper of the Flame
 - **Sap of Nightmares** (id `25781`): Leech recovers based on Chaos Damage as well as Physical Damage
@@ -71,4 +69,6 @@
 
 - **Chaos Damage**: 11% increased Chaos Damage
 - **Chaos Resistance**: +7% to Chaos Resistance
+- **Damage as Chaos**: Gain 4% of Damage as Extra Chaos Damage
+- **Leech**: 11% increased amount of Life Leeched; 11% increased amount of Mana Leeched
 - **Skill Speed**: 4% increased Skill Speed

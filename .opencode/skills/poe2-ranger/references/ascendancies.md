@@ -12,14 +12,14 @@
 - **Bullseye** (id `24226`): Apply 10 Critical Weakness to Enemies when Consuming a Mark on them
 - **Called Shots** (id `59913`): Grants Skill: Called Shots
 - **Endless Munitions** (id `12033`): Skills fire an additional Projectile
-- **Frenzy Charge Duration** (id `24295`): 25% increased Frenzy Charge Duration
 - **Gathering Winds** (id `30`): Gain Tailwind on Skill use
-- **Mark Effect** (id `29871`): 12% increased Effect of your Mark Skills
 - **Mirage Deadeye** (id `5817`): Grants Skill: Mirage Deadeye
 - **Thrilling Chase** (id `23508`): Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled
 
 ### Малые проходные ноды
 
+- **Frenzy Charge Duration**: 25% increased Frenzy Charge Duration
+- **Mark Effect**: 12% increased Effect of your Mark Skills
 - **Projectile Damage**: 12% increased Projectile Damage
 - **Projectile Speed**: 10% increased Projectile Speed
 - **Skill Speed**: 4% increased Skill Speed
@@ -30,10 +30,6 @@
 
 - **Enduring Elixirs** (id `41619`): Life Flask Effects are not removed when Unreserved Life is Filled; Life Flask Effects do not Queue
 - **Overwhelming Toxicity** (id `29074`): Double the number of your Poisons that targets can be affected by at the same time; 50% less Poison Duration
-- **Passive Points** (id `12183`): Grants 1 Passive Skill Point
-- **Path of the Sorceress** (id `12795`): Can Allocate Passive Skills from the Sorceress's starting point; Grants 4 Passive Skill Point
-- **Path of the Warrior** (id `57253`): Can Allocate Passive Skills from the Warrior's starting point; Grants 4 Passive Skill Point
-- **Poison Effect** (id `14508`): 12% increased Magnitude of Poison you inflict
 - **Relentless Pursuit** (id `24868`): Your speed is unaffected by Slows
 - **Running Assault** (id `61991`): Cannot be Heavy Stunned while Sprinting; 40% less Movement Speed Penalty from using Skills while moving
 - **Sustainable Practices** (id `40`): 60% of Evasion Rating also grants Elemental Damage reduction
@@ -44,4 +40,8 @@
 - **Evasion**: 20% increased Evasion Rating
 - **Life Flask Charges**: 20% increased Life Flask Charges gained
 - **Mana Flask Charges**: 20% increased Mana Flask Charges gained
+- **Passive Points**: Grants 1 Passive Skill Point
+- **Path of the Sorceress**: Can Allocate Passive Skills from the Sorceress's starting point; Grants 4 Passive Skill Point
+- **Path of the Warrior**: Can Allocate Passive Skills from the Warrior's starting point; Grants 4 Passive Skill Point
+- **Poison Effect**: 12% increased Magnitude of Poison you inflict
 - **Skill Speed**: 4% increased Skill Speed

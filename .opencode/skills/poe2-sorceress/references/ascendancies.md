@@ -8,23 +8,23 @@
 
 ### Ключевые ноды возвышения
 
-- **Chill Duration** (id `13673`): 25% increased Chill Duration on Enemies
 - **Constant Gale** (id `8867`): You have Arcane Surge
 - **Force of Will** (id `39204`): 20% of Damage is taken from Mana before Life; 20% increased Effect of Arcane Surge on you per ten percent missing Mana
 - **Heavy Snows** (id `61985`): Targets can be affected by two of your Chills at the same time; Your Chills can Slow targets by up to a maximum of 35%; 25% less Magnitude of Chill you inflict
 - **Multiplying Squalls** (id `38578`): +2 to Limit for Elemental Skills
 - **Refracted Infusion** (id `42522`): When collecting an Elemental Infusion, gain another different Elemental Infusion
-- **Remnant Range** (id `12488`): Remnants can be collected from 25% further away
 - **Shaper of Storms** (id `39640`): All Damage from Hits Contributes to Shock Chance
 - **Shaper of Winter** (id `18849`): All Damage from Hits Contributes to Chill Magnitude
-- **Shock Chance** (id `7998`): 20% increased chance to Shock
 - **Storm's Recollection** (id `49189`): Remnants can be collected from 50% further away; Remnants you create reappear once, 3 seconds after being collected
 - **Strike Twice** (id `2857`): Targets can be affected by two of your Shocks at the same time; 25% less Magnitude of Shock you inflict
 - **Tempest Caller** (id `12882`): Trigger Elemental Storm on Critical Hit with Spells; Grants Skill: Elemental Storm
 
 ### Малые проходные ноды
 
+- **Chill Duration**: 25% increased Chill Duration on Enemies
 - **Mana Regeneration**: 12% increased Mana Regeneration Rate
+- **Remnant Range**: Remnants can be collected from 25% further away
+- **Shock Chance**: 20% increased chance to Shock
 - **Spell Critical Damage**: 20% increased Critical Spell Damage Bonus
 
 ## Chronomancer
@@ -32,22 +32,22 @@
 ### Ключевые ноды возвышения
 
 - **Apex of the Moment** (id `49049`): Enemies in your Presence are Slowed by 20%
-- **Buff Expiry Rate** (id `18678`): Buffs on you expire 10% slower
 - **Footprints in the Sand** (id `26638`): Grants Skill: Temporal Rift
 - **Inevitability** (id `42035`): Grants Skill: Inevitable Agony
 - **Now and Again** (id `10987`): Cascadable Spells have 20% chance to Echo; Repeatable Spells have 20% chance to Repeat an additional time
 - **Phased Form** (id `28153`): Take 30% less Damage; 4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage
 - **Quicksand Hourglass** (id `10731`): Grants Sands of Time
-- **Skill Speed and Area of Effect** (id `43128`): 4% increased Skill Speed; 6% increased Area of Effect
-- **Slow Effect** (id `27990`): Debuffs you inflict have 6% increased Slow Magnitude
 - **Ultimate Command** (id `58747`): Grants Skill: Time Freeze
 - **Unbound Encore** (id `3605`): Grants Skill: Time Snap
 
 ### Малые проходные ноды
 
 - **Area of Effect**: 8% increased Area of Effect
+- **Buff Expiry Rate**: Buffs on you expire 10% slower
 - **Cast Speed**: 6% increased Cast Speed
 - **Cooldown Recovery Rate**: 6% increased Cooldown Recovery Rate
+- **Skill Speed and Area of Effect**: 4% increased Skill Speed; 6% increased Area of Effect
+- **Slow Effect**: Debuffs you inflict have 6% increased Slow Magnitude
 
 ## Disciple of Varashta
 
@@ -57,12 +57,10 @@
 - **Barya of Navira** (id `32705`): Grants Skill: Navira, the Last Mirage
 - **Barya of Ruzhan** (id `34207`): Grants Skill: Ruzhan, the Blazing Sword
 - **Baryanic Leylines** (id `36891`): Non-Unique Time-Lost Jewels have 40% increased radius
-- **Energy Shield** (id `30265`): 20% increased maximum Energy Shield
 - **Instruments of Power** (id `20701`): You can equip a Focus while wielding a Staff; 50% reduced bonuses gained from Equipped Focus
 - **Kelari's Deception** (id `23265`): Grants Skill: Kelari's Deception
 - **Kelari's Judgement** (id `25653`): Grants Skill: Kelari's Judgement
 - **Kelari's Malediction** (id `36109`): Grants Skill: Kelari's Malediction
-- **Mana** (id `9843`): 3% increased maximum Mana
 - **Navira's Fracturing** (id `10561`): Grants Skill: Navira's Fracturing
 - **Navira's Oasis** (id `45602`): Grants Skill: Navira's Oasis
 - **Navira's Well** (id `43426`): Grants Skill: Navira's Well
@@ -77,3 +75,5 @@
 
 - **Area of Effect**: 8% increased Area of Effect
 - **Cast Speed**: 4% increased Cast Speed
+- **Energy Shield**: 20% increased maximum Energy Shield
+- **Mana**: 3% increased maximum Mana

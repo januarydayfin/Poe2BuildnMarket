@@ -1,5 +1,7 @@
-function evaluateRpn(tokens, skillTypeSet) {
-  if (!tokens || tokens.length === 0) return true;
+const RPN_OPS = new Set(['AND', 'OR', 'NOT']);
+
+function evaluateRpn(tokens, skillTypeSet, emptyResult) {
+  if (!tokens || tokens.length === 0) return emptyResult;
   const stack = [];
   for (const tok of tokens) {
     if (tok === 'AND') {
@@ -47,12 +49,16 @@ export function checkSupportCompat(skillGem, supportGem) {
   }
 
   const skillTypeSet = new Set(skillGem.skillTypes ?? []);
-  const excludedBy = (supportGem.excludeSkillTypes ?? []).filter((t) => skillTypeSet.has(t));
-  const matchedRequired = evaluateRpn(supportGem.requireSkillTypes ?? [], skillTypeSet);
+  const excludeTokens = supportGem.excludeSkillTypes ?? [];
+  const isExcluded = evaluateRpn(excludeTokens, skillTypeSet, false);
+  const excludedBy = isExcluded
+    ? excludeTokens.filter((t) => !RPN_OPS.has(t) && skillTypeSet.has(t))
+    : [];
+  const matchedRequired = evaluateRpn(supportGem.requireSkillTypes ?? [], skillTypeSet, true);
 
-  const compatible = matchedRequired && excludedBy.length === 0;
+  const compatible = matchedRequired && !isExcluded;
   let reason = 'compatible';
-  if (excludedBy.length > 0) reason = `excluded_by:${excludedBy.join(',')}`;
+  if (isExcluded) reason = `excluded_by:${excludedBy.join(',') || 'rpn_rule'}`;
   else if (!matchedRequired) reason = 'missing_required_skill_types';
 
   return {

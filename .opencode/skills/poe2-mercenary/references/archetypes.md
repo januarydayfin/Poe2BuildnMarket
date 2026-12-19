@@ -11,7 +11,7 @@
 
 ## Проверенные семьи оружия и камней
 - Оружие: **Crossbow** (базовая платформа для болтов и гранат; у Gemling возможны и нестандартные стакерские сетапы под атрибуты).
-- Типичные активные/Spirit-камни (проверять через `node scripts/lookup.mjs gem`): `Permafrost Bolts`, `Fragmentation Rounds`, `Stormblast Bolts`, `Galvanic Shards`, `Explosive Grenade`, `Gas Grenade`, `Flash Grenade`, `Oil Grenade`, `Herald of Thunder`, `Herald of Ash`, `Wind Dancer`, `Overwhelming Presence`.
+- Типичные активные/Spirit-камни (проверять через `node scripts/lookup.mjs gem`): `Permafrost Bolts`, `Fragmentation Rounds`, `Stormblast Bolts`, `Galvanic Rounds`, `Explosive Grenade`, `Gas Grenade`, `Flash Grenade`, `Oil Grenade`, `Herald of Thunder`, `Herald of Ash`, `Wind Dancer`, `Overwhelming Presence`.
 
 ## Прогрессия по этапам
 - **Кампания:** Grenade-левелинг или болты + регулярное обновление арбалета (высокий физ/элем урон, скорость перезарядки Reload Speed / Attack Speed).

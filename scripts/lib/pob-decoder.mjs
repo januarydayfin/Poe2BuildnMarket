@@ -42,7 +42,7 @@ export async function resolvePobbInUrl(rawUrl, fetchFn = globalThis.fetch) {
     throw new Error(`Only pobb.in URLs are allowed (got host "${host}")`);
   }
   const cleanPath = parsed.pathname.replace(/\/+$/, '').replace(/\/raw$/, '');
-  if (!/^\/[A-Za-z0-9_-]{4,64}$/.test(cleanPath)) {
+  if (!/^\/(?:u\/[A-Za-z0-9_-]{1,64}\/)?[A-Za-z0-9_-]{4,64}$/.test(cleanPath)) {
     throw new Error(`Invalid pobb.in build path "${parsed.pathname}"`);
   }
   const rawEndpoint = `https://pobb.in${cleanPath}/raw`;
@@ -252,7 +252,12 @@ export function formatDecodedBuildMd(decoded) {
   lines.push('## Equipped Items');
   for (const entry of items) {
     const { item } = entry;
-    const mods = [...item.implicits.map((m) => `[imp] ${m}`), ...item.explicits].join('; ');
+    const mods = [
+      ...(item.enchantMods ?? []).map((m) => `[ench] ${m}`),
+      ...(item.runeMods ?? []).map((m) => `[rune] ${m}`),
+      ...(item.implicits ?? []).map((m) => `[imp] ${m}`),
+      ...(item.explicits ?? []),
+    ].join('; ');
     lines.push(`- **${entry.slot}**: ${item.name} (${item.baseType}, ${item.rarity ?? '?'}) — ${mods}`);
   }
 

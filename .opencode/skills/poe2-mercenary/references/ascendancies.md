@@ -9,14 +9,9 @@
 ### Ключевые ноды возвышения
 
 - **A Solid Plan** (id `15044`): Persistent Buffs have 50% less Reservation
-- **Banner Area** (id `42845`): Banner Skills have 16% increased Area of Effect
 - **Cannons, Ready!** (id `37523`): +1 to maximum number of Summoned Totems; Skills used by Totems have 30% more Skill Speed; Totems only use Skills when you fire an Attack Projectile
-- **Minion Damage** (id `762`): Minions deal 20% increased Damage
-- **Pin Buildup** (id `4245`): 20% increased Pin Buildup
 - **Polish That Gear** (id `44371`): Gain Deflection Rating equal to 20% of Armour; Gain 100% of Evasion Rating as extra Ailment Threshold
-- **Presence Area** (id `32560`): 20% increased Presence Area of Effect
 - **Right Where We Want Them** (id `54838`): Projectile Damage builds Pin; Pinned enemies cannot perform actions
-- **Spirit** (id `29162`): 8% increased Spirit
 - **Stay Light, Use Cover** (id `32637`): Defend with 200% of Armour; Enemies have an Accuracy Penalty against you based on Distance; Maximum Chance to Evade is 50%; Maximum Physical Damage Reduction is 50%
 - **Strategic Embankments** (id `4086`): Totems you place grant Embankment Auras
 - **Suppressing Fire** (id `44746`): 40% more Immobilisation buildup
@@ -27,6 +22,11 @@
 ### Малые проходные ноды
 
 - **Armour and Evasion**: 15% increased Armour and Evasion Rating
+- **Banner Area**: Banner Skills have 16% increased Area of Effect
+- **Minion Damage**: Minions deal 20% increased Damage
+- **Pin Buildup**: 20% increased Pin Buildup
+- **Presence Area**: 20% increased Presence Area of Effect
+- **Spirit**: 8% increased Spirit
 - **Totem Damage**: 20% increased Totem Damage
 
 ## Witchhunter
@@ -55,11 +55,14 @@
 
 - **Adaptive Capability** (id `53108`): Attribute Requirements of Gems can be satisified by your highest Attribute
 - **Advanced Thaumaturgy** (id `14429`): Gem Quality grants Socketed Skills an additional effect
-- **Attributes** (id `1442`): 3% increased Attributes
 - **Enhanced Effectiveness** (id `58591`): 20% less Attributes; Inherent bonuses gained from Attributes are doubled
 - **Essence of Virtue** (id `11641`): Grants Skill: Virtuous Barrier
 - **Gem Studded** (id `30996`): For each colour of Socketed Support Gem that is most numerous, gain:; Red: Hits against you have no Critical Damage Bonus; Blue: Skills have 30% less cost; Green: 40% less Movement Speed Penalty from using Skills while Moving
 - **Integrated Efficiency** (id `57819`): Skills deal 20% increased Damage per Connected Red Support Gem; Skills have 6% increased Skill Speed per Connected Green Support Gem; Skills have 20% increased Critical Hit Chance per Connected Blue Support Gem
-- **Reduced Attribute Requirements** (id `3084`): Equipment and Skill Gems have 4% reduced Attribute Requirements
-- **Skill Gem Quality** (id `34882`): +2% to Quality of all Skills
 - **Thaumaturgical Infusion** (id `36728`): +1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed; +1% to Maximum Fire Resistance per 3 Red Support Gems Socketed; +1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed
+
+### Малые проходные ноды
+
+- **Attributes**: 3% increased Attributes
+- **Reduced Attribute Requirements**: Equipment and Skill Gems have 4% reduced Attribute Requirements
+- **Skill Gem Quality**: +2% to Quality of all Skills

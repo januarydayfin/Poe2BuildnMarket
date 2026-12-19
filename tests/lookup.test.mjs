@@ -66,6 +66,33 @@ test('checkSupportCompat evaluates PoB2 RPN AND/OR/NOT, implicit OR, and exclude
   );
   assert.equal(nonSupport.compatible, false);
   assert.equal(nonSupport.reason, 'not_a_support');
+
+  // RPN inside excludeSkillTypes (e.g., Font of Blood: Minion AND Persistent; Ancestral Call: HasUsageCondition AND NOT IsTempestBell)
+  const fontSupport = {
+    name: 'Font of Blood',
+    kind: 'support',
+    requireSkillTypes: [],
+    excludeSkillTypes: ['Minion', 'Persistent', 'AND'],
+    gemFamily: [],
+  };
+  assert.equal(checkSupportCompat({ name: 'Persistent Buff', kind: 'spirit', skillTypes: ['Persistent'] }, fontSupport).compatible, true);
+  assert.equal(checkSupportCompat({ name: 'Persistent Minion', kind: 'spirit', skillTypes: ['Minion', 'Persistent'] }, fontSupport).compatible, false);
+
+  const ancestralCall = {
+    name: 'Ancestral Call I',
+    kind: 'support',
+    requireSkillTypes: ['Melee', 'Strike', 'AND'],
+    excludeSkillTypes: ['Triggered', 'HasUsageCondition', 'IsTempestBell', 'NOT', 'AND'],
+    gemFamily: [],
+  };
+  assert.equal(
+    checkSupportCompat({ name: 'Tempest Bell', kind: 'active', skillTypes: ['Melee', 'Strike', 'HasUsageCondition', 'IsTempestBell'] }, ancestralCall).compatible,
+    true,
+  );
+  assert.equal(
+    checkSupportCompat({ name: 'Conditional Strike', kind: 'active', skillTypes: ['Melee', 'Strike', 'HasUsageCondition'] }, ancestralCall).compatible,
+    false,
+  );
 });
 
 test('runLookup queries real 1.0 data/generated across gem, compat, node, unique, stat, class', () => {
@@ -76,6 +103,9 @@ test('runLookup queries real 1.0 data/generated across gem, compat, node, unique
 
   const okCompat = runLookup(['compat', 'Leap Slam', 'Aftershock I'], dataDir);
   assert.equal(okCompat.compatible, true);
+
+  const bellCompat = runLookup(['compat', 'Tempest Bell', 'Ancestral Call I'], dataDir);
+  assert.equal(bellCompat.compatible, true);
 
   const badCompat = runLookup(['compat', 'Ice Nova', 'Aftershock I'], dataDir);
   assert.equal(badCompat.compatible, false);

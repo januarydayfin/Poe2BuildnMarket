@@ -16,5 +16,7 @@
     "metaGuides": 44,
     "metaGuides10": 41
   },
-  "warnings": []
+  "warnings": [
+    "poe.ninja sync failed (kept cached): fetch failed"
+  ]
 }

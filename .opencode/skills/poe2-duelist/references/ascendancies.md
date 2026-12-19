@@ -8,27 +8,22 @@
 
 ### Ключевые ноды возвышения
 
-- **Attack Damage** (id `27144`): 15% increased Attack Damage
 - **Avalanche** (id `26959`): Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius
 - **Deadly Current** (id `2349`): Brinerot Arc Chains an additional time; Conduit of the Stormy Seas creates two Conduits
 - **Forged in Pain** (id `52449`): Molten Eruptions grant Redblade-Forged on Hit
 - **Formative Years** (id `30726`): Select a clever trick learned in your youth
 - **From the Ashes** (id `29066`): Ignites you inflict spread to other Enemies that; stay within 1.5 metres for 0.5 seconds
 - **Heat Mirage** (id `15479`): Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike
-- **Karui Artefacts** (id `49874`): +200 to maximum Life; Attacks gain added Physical damage equal to 15% of their Life Cost; Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds
 - **Lessons in War** (id `635`): Select a Skill learned from your time with a Warband; Enables a set of passives associated with the selected Skill
 - **Lightning Strikes** (id `5252`): Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within its radius
 - **Manifold Master** (id `50042`): Gain an additional Weapon Set; Select 1 free Weapon Mastery for each Weapon Set; Martial Weapons have 20% reduced Attribute Requirements; 6 Passive Skill Points become Weapon Set Skill Points
-- **Maraketh Artefacts** (id `37`): Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes; Hits from your Sand Disks inflict 1 Wind Blade; 15% increased Strength
 - **Molten Offering** (id `15234`): Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage
 - **Mountain's Favour** (id `38214`): Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage
 - **Myriad Flurry** (id `40578`): Create 3 Tempests with 40% less Durability; Tempests no longer copy Projectiles
 - **One with Winter** (id `54987`): Freeze you inflict can be Consumed +1 times before being removed
-- **Passive Points** (id `34463`): Grants 1 Passive Skill Point
 - **The Storm Lord** (id `9029`): Lightning damage from Hits does not Contribute to Shock Chance; Lightning damage from Hits Contributes to Electrocution Buildup; Targets you Electrocute are Shocked
 - **Traditions of Combat** (id `34566`): Choose a culture from which to learn and unlock passive benefits
 - **Tsoatha's Blessing** (id `62321`): Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage
-- **Vaal Artefacts** (id `1718`): 10% chance to Aggravate Bleeding on targets you Hit with Attacks; Martial Weapons have 30% reduced Attribute Requirements; Life Leech recovers based on your Fire damage as well as Physical damage
 - **Warband: Fighting** (id `56149`): Select a Warband to reveal new Passive Skills
 - **Warband: Introduction** (id `65349`): Select a Warband to reveal new Passive Skills
 - **Warband: Mastery** (id `36093`): Select a Warband to reveal new Passive Skills
@@ -44,18 +39,19 @@
 ### Малые проходные ноды
 
 - **Armour and Evasion**: 15% increased Armour and Evasion Rating
+- **Attack Damage**: 15% increased Attack Damage
 - **Attack Speed**: 4% increased Attack Speed
+- **Karui Artefacts**: +200 to maximum Life; Attacks gain added Physical damage equal to 15% of their Life Cost; Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds
+- **Maraketh Artefacts**: Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes; Hits from your Sand Disks inflict 1 Wind Blade; 15% increased Strength
+- **Passive Points**: Grants 1 Passive Skill Point
+- **Vaal Artefacts**: 10% chance to Aggravate Bleeding on targets you Hit with Attacks; Martial Weapons have 30% reduced Attribute Requirements; Life Leech recovers based on your Fire damage as well as Physical damage
 
 ## Knight
 
 ### Ключевые ноды возвышения
 
-- **Banner Area** (id `30474`): Banner Skills have 15% increased Area of Effect
-- **Banner Duration** (id `3731`): Banner Skills have 25% increased Duration
-- **Companion Damage** (id `15395`): Companions deal 15% increased Damage
 - **Esteemed Mentor** (id `52006`): Grants Skill: Summon Squire
 - **Glorious Entrance** (id `7040`): Grants Skill: Liberator's Chariot
-- **Glory Generation** (id `60949`): Skills which require Glory generate 1 Glory every 2 seconds
 - **Honourbound** (id `39210`): Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence; Gain 4 Valour per 10 Glory consumed; Grants Skill: Honourbound Blade
 - **Lead the Crusade** (id `52121`): Skills which require Glory generate 3 Glory every 2 seconds
 - **Oathsworn** (id `14460`): When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds
@@ -64,4 +60,8 @@
 ### Малые проходные ноды
 
 - **Armour and Evasion**: 15% increased Armour and Evasion Rating
+- **Banner Area**: Banner Skills have 15% increased Area of Effect
+- **Banner Duration**: Banner Skills have 25% increased Duration
 - **Block**: 8% increased Block chance
+- **Companion Damage**: Companions deal 15% increased Damage
+- **Glory Generation**: Skills which require Glory generate 1 Glory every 2 seconds

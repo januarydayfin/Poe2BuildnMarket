@@ -54,7 +54,9 @@ test('parseTreeJson extracts classes, Lich/Abyssal Lich replacement, and node ki
   assert.equal(treeNodes['55'].kind, 'notable');
   assert.equal(treeNodes['30'].kind, 'ascendancy');
   assert.equal(treeNodes['30'].ascendancy, 'Lich');
+  assert.equal(treeNodes['30'].isNotable, true);
   assert.equal(treeNodes['74'].kind, 'ascendancyStart');
+  assert.equal(treeNodes['74'].isNotable, false);
   assert.equal(treeNodes['344'].kind, 'jewel');
   assert.equal(treeNodes['900'].kind, 'small');
   assert.equal(treeNodes.root, undefined);

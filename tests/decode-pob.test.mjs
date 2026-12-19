@@ -142,5 +142,34 @@ test('resolvePobbInUrl rejects non-pobb.in hosts and fetches /raw for valid pobb
   assert.equal(requestedUrl, 'https://pobb.in/AbCd1234/raw');
   assert.equal(code, 'eJxtestcode');
 
+  const userCode = await resolvePobbInUrl('https://pobb.in/u/Palsteron/XyZ98765', mockFetch);
+  assert.equal(requestedUrl, 'https://pobb.in/u/Palsteron/XyZ98765/raw');
+  assert.equal(userCode, 'eJxtestcode');
+
   assert.throws(() => decodePobCode('not-valid-zlib!!!'), /Invalid PoB2 share code/i);
+});
+
+test('formatDecodedBuildMd includes enchantMods and runeMods in equipped item summaries', () => {
+  const md = formatDecodedBuildMd({
+    build: { className: 'Warrior', ascendClassName: 'Titan', level: 80, mainSocketGroup: 1, stats: {} },
+    tree: { treeVersion: '1_0', totalNodes: 0, ascendancyNodes: [], keystones: [], notables: [], jewelSockets: 0, smallNodesCount: 0, unknownNodeIds: [] },
+    skills: [],
+    items: [
+      {
+        slot: 'Amulet',
+        itemId: '1',
+        item: {
+          name: 'Gold Amulet',
+          baseType: 'Gold Amulet',
+          rarity: 'Rare',
+          implicits: ['+15% Rarity'],
+          enchantMods: ['Allocates Hulking Form'],
+          runeMods: ['+12% Fire Resistance'],
+          explicits: ['+80 to maximum Life'],
+        },
+      },
+    ],
+  });
+  assert.ok(md.includes('Allocates Hulking Form'));
+  assert.ok(md.includes('+12% Fire Resistance'));
 });

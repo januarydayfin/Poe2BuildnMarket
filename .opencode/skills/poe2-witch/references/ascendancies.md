@@ -13,20 +13,20 @@
 - **Beidat's Hand** (id `24039`): Reserves 33% of Life; +1 to Maximum Energy Shield per 8 Maximum Life
 - **Beidat's Will** (id `46644`): Reserves 33% of Life; +1 to Maximum Spirit per 25 Maximum Life
 - **Demonic Possession** (id `25239`): Grants Skill: Demon Form
-- **Life** (id `7793`): 3% increased maximum Life
 - **Loyal Hellhound** (id `17754`): Grants Skill: Summon Infernal Hound
 - **Loyal Pack** (id `10694`): Summon 2 additional Infernal Hounds
-- **Mana** (id `24135`): 3% increased maximum Mana
 - **Mastered Darkness** (id `61267`): Demonflame has no maximum
-- **Minion Damage** (id `23880`): Minions deal 15% increased Damage
-- **Minion Life** (id `39470`): Minions have 12% increased maximum Life
-- **Minion Revive Speed** (id `770`): Minions Revive 10% faster
 - **Pyromantic Pact** (id `34419`): Gain 5% of Damage as Extra Fire Damage; Grants Skill: Pyromantic Pact
 - **Vassal of K'Tash** (id `13174`): Grants Skill: Demon Magus
 
 ### Малые проходные ноды
 
 - **Cooldown Recovery Rate**: 6% increased Cooldown Recovery Rate
+- **Life**: 3% increased maximum Life
+- **Mana**: 3% increased maximum Mana
+- **Minion Damage**: Minions deal 15% increased Damage
+- **Minion Life**: Minions have 12% increased maximum Life
+- **Minion Revive Speed**: Minions Revive 10% faster
 - **Spell Damage**: 12% increased Spell Damage
 
 ## Blood Mage
@@ -35,12 +35,8 @@
 
 - **Blood Barbs** (id `26282`): Grants Skill: Exsanguinate
 - **Crimson Power** (id `31223`): Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour
-- **Curse Effect** (id `30071`): 6% increased Curse Magnitudes
 - **Dominion of Blood** (id `65518`): Grants Skill: Dominate
 - **Grasping Wounds** (id `56162`): 25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead
-- **Life** (id `3165`): 3% increased maximum Life
-- **Life Leech** (id `48551`): 12% increased amount of Life Leeched
-- **Minion Damage** (id `13254`): Minions deal 15% increased Damage
 - **Sanguimancy** (id `8415`): Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants
 - **Sanguine Tides** (id `52703`): Life Leech effects are not removed when Unreserved Life is Filled; Grants Skill: Blood Reservoir
 - **Sunder the Flesh** (id `26383`): Base Critical Hit Chance for Spells is 15%
@@ -49,6 +45,10 @@
 
 ### Малые проходные ноды
 
+- **Curse Effect**: 6% increased Curse Magnitudes
+- **Life**: 3% increased maximum Life
+- **Life Leech**: 12% increased amount of Life Leeched
+- **Minion Damage**: Minions deal 15% increased Damage
 - **Physical Damage**: 15% increased Physical Damage
 - **Spell Critical Chance**: 12% increased Critical Hit Chance for Spells
 
@@ -59,12 +59,8 @@
 - **Blackened Heart** (id `2877`): 4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana
 - **Crystalline Phylactery** (id `17788`): Can Socket a non-Unique Basic Jewel into the Phylactery; 100% increased Effect of bonuses gained from Socketed Jewel; 50% more Mana Cost of Skills if you have no Energy Shield
 - **Eldritch Empowerment** (id `58932`): Sacrificing Energy Shield does not interrupt Recharge; Sacrifice 5% of maximum Energy Shield when you Cast a Spell; Spells for which this Sacrifice was fully made deal 30% more Damage
-- **Energy Shield** (id `39241`): 20% increased maximum Energy Shield
-- **Energy Shield if Consumed Power Charge** (id `2995`): 30% increased maximum Energy Shield if you've consumed a Power Charge Recently
 - **Eternal Life** (id `28431`): Your Life cannot change while you have Energy Shield
 - **Incessant Cacophony** (id `59`): Curses you inflict have infinite Duration; You can apply an additional Curse
-- **Life** (id `33141`): 3% increased maximum Life
-- **Mana** (id `20772`): 3% increased maximum Mana
 - **Necromantic Conduit** (id `26085`): While you are not on Low Mana, you and Allies in your Presence have Unholy Might; Lose 5% of maximum Mana per Second
 - **Price of Power** (id `2516`): Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage
 - **Rupture the Soul** (id `23352`): Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage
@@ -73,6 +69,10 @@
 ### Малые проходные ноды
 
 - **Curse Area**: 15% increased Area of Effect of Curses
+- **Energy Shield**: 20% increased maximum Energy Shield
+- **Energy Shield if Consumed Power Charge**: 30% increased maximum Energy Shield if you've consumed a Power Charge Recently
+- **Life**: 3% increased maximum Life
+- **Mana**: 3% increased maximum Mana
 
 ## Abyssal Lich *(альтернативная форма для Lich)*
 

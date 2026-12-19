@@ -12,7 +12,6 @@
 - **Critical Strike** (id `9294`): Chance to Hit with Attacks can exceed 100%; Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks
 - **Elemental Surge** (id `7979`): When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge; Grants Skill: Elemental Surge
 - **In for the Kill** (id `35187`): 20% increased Movement Speed while an enemy with an Open Weakness is in your Presence; 40% increased Skill Speed while an enemy with an Open Weakness is in your Presence
-- **Life Leech** (id `2702`): 12% increased amount of Life Leeched
 - **Mystic Harvest** (id `3065`): Life Leech recovers based on your Elemental damage as well as Physical damage
 - **Penetrate** (id `41008`): Attacks using your Weapons have Added Physical Damage equal; to 25% of the Accuracy Rating on the Weapon
 - **Predatory Instinct** (id `55796`): Reveal Weaknesses against Rare and Unique enemies; 25% more damage against enemies with an Open Weakness
@@ -25,19 +24,16 @@
 - **Elemental Damage**: 12% increased Elemental Damage
 - **Evasion**: 20% increased Evasion Rating
 - **Flask Recovery**: 20% increased Life and Mana Recovery from Flasks
+- **Life Leech**: 12% increased amount of Life Leeched
 - **Skill Speed**: 4% increased Skill Speed
 
 ## Spirit Walker
 
 ### Ключевые ноды возвышения
 
-- **Companion Life and Area** (id `45228`): Companions have 10% increased Area of Effect; Companions have 15% increased maximum Life
 - **Idolatry** (id `56489`): Companions deal 10% increased damage per Idol in your Equipment; 2% increased Reservation Efficiency of Skills per Idol in your Equipment; -4% to all Elemental Resistances per non-Idol Augment in your Equipment
-- **Movement Speed** (id `26294`): 2% increased Movement Speed
 - **Primal Bounty** (id `46070`): Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3; Expend an Owl Feather when you Dodge to trigger Primal Bounty; Grants Skill: Primal Bounty
 - **Sacred Unity** (id `28254`): Bear Spirit gains Embrace of the Wild; Vivid Stags leap towards enemies; Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground
-- **Shared Companion Damage** (id `21519`): Companions deal 10% increased Damage; 10% increased Damage while your Companion is in your Presence
-- **Spirit** (id `5733`): +10 to Spirit
 - **The Catha's Guidance** (id `27773`): Gain a Vivid Wisp when Vivid Stampede ends; Stags deal 20% more damage per leap; Stags have 20% more Shock Magnitude per leap
 - **The Mhacha's Gift** (id `4367`): Dodging can expend up to 2 Owl Feathers, granting Primal Bounty 100% more; Empowerment effect per additional Feather expended; Gain Owl Feathers 50% faster
 - **The Mórrigan's Balance** (id `765`): Companions gain added Attack damage equal to 60% of your main hand Weapon's damage
@@ -47,28 +43,32 @@
 
 ### Малые проходные ноды
 
+- **Companion Life and Area**: Companions have 10% increased Area of Effect; Companions have 15% increased maximum Life
+- **Movement Speed**: 2% increased Movement Speed
 - **Projectile Damage**: 12% increased Projectile Damage
+- **Shared Companion Damage**: Companions deal 10% increased Damage; 10% increased Damage while your Companion is in your Presence
+- **Spirit**: +10 to Spirit
 
 ## Ritualist
 
 ### Ключевые ноды возвышения
 
 - **As the Whispers Demand** (id `30233`): Grants Skill: Ritual Sacrifice
-- **Attributes** (id `3223`): 3% increased Attributes
-- **Charm Charges** (id `37972`): 15% increased Charm Charges gained
 - **Corrupted Lifeforce** (id `37046`): 15% more Damage against Enemies affected by Blood Boils; Grants Skill: Blood Boil
 - **Devotion to the King** (id `38813`): Grants Skill: Queen's Procession
 - **Intricate Sigils** (id `4891`): +1 Charm Slot; 20% more Charm Charges gained
 - **Mind Phylacteries** (id `18280`): Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges
-- **Movement Speed** (id `22661`): 3% increased Movement Speed
 - **Mystic Attunement** (id `7068`): 25% increased bonuses gained from Equipped Rings and Amulets
-- **Reduced Mana** (id `58574`): 30% reduced maximum Mana
-- **Reduced Resistances** (id `17058`): -20% to all Elemental Resistances
-- **Reduced Spirit** (id `42017`): 25% reduced Spirit
 - **Unfurled Finger** (id `34785`): +1 Ring Slot
 - **Wildwood Persistence** (id `62804`): Elemental Damage also Contributes to Bleeding Magnitude; Immune to Corrupted Blood; 10% increased Life Recovery rate per 5% missing Unreserved Life
 
 ### Малые проходные ноды
 
+- **Attributes**: 3% increased Attributes
+- **Charm Charges**: 15% increased Charm Charges gained
 - **Life Recovery Rate**: 10% increased Life Recovery rate
+- **Movement Speed**: 3% increased Movement Speed
 - **Physical Damage**: 15% increased Physical Damage
+- **Reduced Mana**: 30% reduced maximum Mana
+- **Reduced Resistances**: -20% to all Elemental Resistances
+- **Reduced Spirit**: 25% reduced Spirit

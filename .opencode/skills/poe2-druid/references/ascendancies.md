@@ -9,23 +9,23 @@
 ### Ключевые ноды возвышения
 
 - **Converging Paths** (id `4197`): Grants Skill: Moment of Vulnerability
-- **Critical Damage Bonus on You** (id `25092`): Hits against you have 12% reduced Critical Damage Bonus
 - **Entwined Realities** (id `32905`): Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree
 - **Fateful Vision** (id `37782`): Grants Skill: Align Fate
 - **Forced Outcome** (id `55135`): Inevitable Critical Hits
 - **Harmony Within** (id `30904`): Hit damage is taken from Mana before Life if your current Mana is higher than your current Life; 15% less maximum Life; 15% less maximum Mana
-- **Immobilisation Buildup** (id `56505`): 20% increased Immobilisation Buildup
-- **Life and Mana Regeneration Rate** (id `21284`): 8% increased Life Regeneration rate; 8% increased Mana Regeneration Rate
-- **Passive Point** (id `11335`): Grants 1 Passive Skill Point
 - **The Lesser Harm** (id `34313`): Enemy Critical Hit Chance against you is Unlucky; Damage of Enemies Hitting you is Unlucky
 - **The Unseen Path** (id `5571`): Walk the Paths Not Taken
-- **Totem Cast and Attack Speed** (id `15275`): Spells Cast by Totems have 5% increased Cast Speed; Attacks used by Totems have 5% increased Attack Speed
 - **Unnamed Heartwood** (id `52374`): +1 to maximum number of Summoned Totems; Totems die 6 seconds after their Life is reduced to 0; 50% increased Cost Efficiency of Skills used by Totems
 
 ### Малые проходные ноды
 
+- **Critical Damage Bonus on You**: Hits against you have 12% reduced Critical Damage Bonus
 - **Critical Hit Chance**: 12% increased Critical Hit Chance
+- **Immobilisation Buildup**: 20% increased Immobilisation Buildup
+- **Life and Mana Regeneration Rate**: 8% increased Life Regeneration rate; 8% increased Mana Regeneration Rate
+- **Passive Point**: Grants 1 Passive Skill Point
 - **Spell Damage**: 12% increased Spell Damage
+- **Totem Cast and Attack Speed**: Spells Cast by Totems have 5% increased Cast Speed; Attacks used by Totems have 5% increased Attack Speed
 
 ## Shaman
 
@@ -35,7 +35,6 @@
 - **Bringer of the Apocalypse** (id `28745`): Grants Skill: Apocalypse
 - **Druidic Champion** (id `56933`): Every 2 Rage also grants 1% more Spell damage
 - **Furious Wellspring** (id `35762`): No Inherent loss of Rage; Regenerate 6% of your maximum Rage per second; Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate; Skills have +5 to Rage cost; +7 to Maximum Rage
-- **Maximum Rage** (id `35920`): +3 to Maximum Rage
 - **Reactive Growth** (id `58646`): Adapt to the highest Elemental Damage Type of each Hit you take; 10% less Elemental Damage taken; 10% less Damage taken of each Elemental Damage Type per matching Adaptation
 - **Sacred Flow** (id `16204`): +40 to Spirit for each of your empty Charm slots
 - **Turning of the Seasons** (id `62523`): Gain 10% of Damage as Extra Damage of a random Element; Enemies in your Presence have Exposure
@@ -47,3 +46,4 @@
 - **Elemental Damage**: 12% increased Elemental Damage
 - **Elemental Resistances**: +3% to all Elemental Resistances
 - **Flask Recovery**: 20% increased Life and Mana Recovery from Flasks
+- **Maximum Rage**: +3 to Maximum Rage

@@ -13,10 +13,12 @@ function groupAscendancyNodes(treeNodes, ascendancyName) {
   for (const n of nodes) {
     const key = `${n.name}::${n.stats.join('|')}`;
     const isSmall =
-      n.stats.length === 1 &&
-      /^(?:(?:\+\d+ to (?:Strength|Dexterity|Intelligence|all Attributes|maximum Life|maximum Mana))|(?:\d+% increased (?:Armour|Evasion|Energy Shield|Attack Speed|Cast Speed|Critical|Damage|Spell Damage|Physical Damage|Elemental Damage|Chaos Damage|Minion|Life|Mana|Block|Stun|Area|Projectile|Melee|Bleed|Poison|Trap|Totem|Accuracy|Skill Speed|Cooldown))|(?:\+\d+% to (?:Fire|Cold|Lightning|Chaos|all Elemental) Resistance))/i.test(
-        n.stats[0],
-      );
+      typeof n.isNotable === 'boolean'
+        ? !n.isNotable
+        : n.stats.length === 1 &&
+          /^(?:(?:\+\d+ to (?:Strength|Dexterity|Intelligence|all Attributes|maximum Life|maximum Mana))|(?:\d+% increased (?:Armour|Evasion|Energy Shield|Attack Speed|Cast Speed|Critical|Damage|Spell Damage|Physical Damage|Elemental Damage|Chaos Damage|Minion|Life|Mana|Block|Stun|Area|Projectile|Melee|Bleed|Poison|Trap|Totem|Accuracy|Skill Speed|Cooldown))|(?:\+\d+% to (?:Fire|Cold|Lightning|Chaos|all Elemental) Resistance))/i.test(
+            n.stats[0],
+          );
     if (isSmall) {
       if (!seenMinor.has(key)) {
         seenMinor.add(key);

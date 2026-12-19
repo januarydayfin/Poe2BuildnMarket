@@ -18,6 +18,23 @@ function cleanModLine(line) {
     .trim();
 }
 
+function parseInlineRequirements(line, requirements) {
+  const levelMatch = /\bLevel\s*:?\s*(\d+)/i.exec(line);
+  if (levelMatch) requirements.level = Number(levelMatch[1]);
+
+  const strAfter = /\b(?:Str|Strength)\s*:\s*(\d+)/i.exec(line);
+  const strBefore = /\b(\d+)\s+(?:Str|Strength)\b/i.exec(line);
+  if (strAfter || strBefore) requirements.str = Number((strAfter ?? strBefore)[1]);
+
+  const dexAfter = /\b(?:Dex|Dexterity)\s*:\s*(\d+)/i.exec(line);
+  const dexBefore = /\b(\d+)\s+(?:Dex|Dexterity)\b/i.exec(line);
+  if (dexAfter || dexBefore) requirements.dex = Number((dexAfter ?? dexBefore)[1]);
+
+  const intAfter = /\b(?:Int|Intelligence)\s*:\s*(\d+)/i.exec(line);
+  const intBefore = /\b(\d+)\s+(?:Int|Intelligence)\b/i.exec(line);
+  if (intAfter || intBefore) requirements.int = Number((intAfter ?? intBefore)[1]);
+}
+
 function parsePobInternalItem(rawText) {
   const lines = rawText
     .split(/\r?\n/)
@@ -38,7 +55,7 @@ function parsePobInternalItem(rawText) {
   if (
     (rarity === 'Rare' || rarity === 'Unique') &&
     lines[idx] &&
-    !/^(Item Level:|Quality:|LevelReq:|Implicits:|Sockets:|Armour:|Evasion:|Energy Shield:|Unique ID:|Variant:|Radius:|Limited to:)/i.test(
+    !/^(Item Class:|Item Level:|Quality:|LevelReq:|Implicits:|Sockets:|Armour|Evasion|Energy ?Shield|Unique ID:|Variant:|Radius:|Limited to:|League:|Source:|Catalyst:)/i.test(
       lines[idx],
     )
   ) {
@@ -46,6 +63,7 @@ function parsePobInternalItem(rawText) {
     idx++;
   }
 
+  let itemClass = null;
   let itemLevel = null;
   let quality = null;
   let sockets = null;
@@ -63,42 +81,61 @@ function parsePobInternalItem(rawText) {
     mirrored: false,
   };
 
+  const implicitsLineIdx = lines.findIndex((l, i) => i >= idx && /^Implicits:\s*\d+/i.test(l));
   let implicitsExpected = 0;
-  let inMods = false;
+  let modStartIdx = idx;
 
-  for (; idx < lines.length; idx++) {
-    const line = lines[idx];
-    if (!inMods) {
-      if (/^Implicits:\s*(\d+)/i.test(line)) {
-        implicitsExpected = Number(RegExp.$1);
-        inMods = true;
-        continue;
-      }
-      if (/^Item Level:\s*(\d+)/i.test(line)) {
-        itemLevel = Number(RegExp.$1);
-        continue;
-      }
-      if (/^Quality:\s*\+?(\d+)/i.test(line)) {
-        quality = Number(RegExp.$1);
-        continue;
-      }
-      if (/^LevelReq:\s*(\d+)/i.test(line)) {
-        requirements.level = Number(RegExp.$1);
-        continue;
-      }
-      if (/^Sockets:\s*(.+)/i.test(line)) {
-        sockets = RegExp.$1.trim();
-        continue;
-      }
-      if (/^(Unique ID:|Crafted:|Prefix:|Suffix:|Variant:|Selected Variant:|Armour:|Evasion:|Energy Shield:|Ward:|Spirit:|Rune:|Charm Slots:)/i.test(line)) {
-        continue;
-      }
-      // If no Implicits header was encountered, treat remaining lines as explicit mods
-      inMods = true;
+  if (implicitsLineIdx !== -1) {
+    const im = /^Implicits:\s*(\d+)/i.exec(lines[implicitsLineIdx]);
+    implicitsExpected = im ? Number(im[1]) : 0;
+    for (let i = idx; i < implicitsLineIdx; i++) {
+      const line = lines[i];
+      let m;
+      if ((m = /^Item Class:\s*(.+)$/i.exec(line))) itemClass = m[1].trim();
+      else if ((m = /^Item Level:\s*(\d+)/i.exec(line))) itemLevel = Number(m[1]);
+      else if ((m = /^Quality(?:\s*\([^)]*\))?:\s*\+?(\d+)/i.exec(line))) quality = Number(m[1]);
+      else if ((m = /^LevelReq:\s*(\d+)/i.exec(line))) requirements.level = Number(m[1]);
+      else if ((m = /^Sockets:\s*(.+)$/i.exec(line))) sockets = m[1].trim();
+      else if ((m = /^Armour:\s*(\d+)/i.exec(line))) properties.armour = Number(m[1]);
+      else if ((m = /^Evasion(?: Rating)?:\s*(\d+)/i.exec(line))) properties.evasion = Number(m[1]);
+      else if ((m = /^Energy Shield:\s*(\d+)/i.exec(line))) properties.energyShield = Number(m[1]);
+      else if ((m = /^Spirit:\s*(\d+)/i.exec(line))) properties.spirit = Number(m[1]);
     }
+    modStartIdx = implicitsLineIdx + 1;
+  } else {
+    while (modStartIdx < lines.length) {
+      const line = lines[modStartIdx];
+      let m;
+      if ((m = /^Item Class:\s*(.+)$/i.exec(line))) itemClass = m[1].trim();
+      else if ((m = /^Item Level:\s*(\d+)/i.exec(line))) itemLevel = Number(m[1]);
+      else if ((m = /^Quality(?:\s*\([^)]*\))?:\s*\+?(\d+)/i.exec(line))) quality = Number(m[1]);
+      else if ((m = /^LevelReq:\s*(\d+)/i.exec(line))) requirements.level = Number(m[1]);
+      else if ((m = /^Sockets:\s*(.+)$/i.exec(line))) sockets = m[1].trim();
+      else if ((m = /^Armour:\s*(\d+)/i.exec(line))) properties.armour = Number(m[1]);
+      else if ((m = /^Evasion(?: Rating)?:\s*(\d+)/i.exec(line))) properties.evasion = Number(m[1]);
+      else if ((m = /^Energy Shield:\s*(\d+)/i.exec(line))) properties.energyShield = Number(m[1]);
+      else if ((m = /^Spirit:\s*(\d+)/i.exec(line))) properties.spirit = Number(m[1]);
+      else if (
+        /^(Unique ID:|Crafted:|Prefix:|Suffix:|Variant:|Selected Variant:|ArmourBasePercentile:|EvasionBasePercentile:|EnergyShieldBasePercentile:|Ward:|Rune:|Charm Slots:|League:|Source:|Catalyst:|Radius:|Limited to:)/i.test(
+          line,
+        )
+      ) {
+        // skip known PoB2 metadata header
+      } else {
+        break;
+      }
+      modStartIdx++;
+    }
+  }
 
+  for (let i = modStartIdx; i < lines.length; i++) {
+    const line = lines[i];
     if (/^Corrupted$/i.test(line)) {
       flags.corrupted = true;
+      continue;
+    }
+    if (/^Desecrated$/i.test(line)) {
+      flags.desecrated = true;
       continue;
     }
     if (/^Mirrored$/i.test(line)) {
@@ -128,7 +165,7 @@ function parsePobInternalItem(rawText) {
   }
 
   return {
-    itemClass: null,
+    itemClass,
     rarity,
     name,
     baseType,
@@ -175,10 +212,11 @@ export function parseClipboardItem(rawText) {
   const header = sections[0] ?? [];
   const nameLines = [];
   for (const line of header) {
-    if (/^Item Class:\s*(.+)$/i.test(line)) {
-      itemClass = RegExp.$1.trim();
-    } else if (/^Rarity:\s*(.+)$/i.test(line)) {
-      const r = RegExp.$1.trim();
+    let m;
+    if ((m = /^Item Class:\s*(.+)$/i.exec(line))) {
+      itemClass = m[1].trim();
+    } else if ((m = /^Rarity:\s*(.+)$/i.exec(line))) {
+      const r = m[1].trim();
       rarity = r.charAt(0).toUpperCase() + r.slice(1).toLowerCase();
     } else {
       nameLines.push(line);
@@ -216,9 +254,14 @@ export function parseClipboardItem(rawText) {
 
   for (let sIdx = 1; sIdx < sections.length; sIdx++) {
     const sec = sections[sIdx];
+    let m;
 
     if (sec.length === 1 && /^Corrupted$/i.test(sec[0])) {
       flags.corrupted = true;
+      continue;
+    }
+    if (sec.length === 1 && /^Desecrated$/i.test(sec[0])) {
+      flags.desecrated = true;
       continue;
     }
     if (sec.length === 1 && /^Unidentified$/i.test(sec[0])) {
@@ -229,46 +272,62 @@ export function parseClipboardItem(rawText) {
       flags.mirrored = true;
       continue;
     }
-    if (sec.length === 1 && /^Item Level:\s*(\d+)/i.test(sec[0])) {
-      itemLevel = Number(RegExp.$1);
+    if (sec.length === 1 && (m = /^Item Level:\s*(\d+)/i.exec(sec[0]))) {
+      itemLevel = Number(m[1]);
       continue;
     }
-    if (sec.length === 1 && /^Sockets:\s*(.+)$/i.test(sec[0])) {
-      sockets = RegExp.$1.trim();
+    if (sec.length === 1 && (m = /^Sockets:\s*(.+)$/i.exec(sec[0]))) {
+      sockets = m[1].trim();
       continue;
     }
     if (/^Requirements:/i.test(sec[0])) {
       for (const line of sec.slice(1)) {
-        if (/^Level:\s*(\d+)/i.test(line)) requirements.level = Number(RegExp.$1);
-        else if (/^(?:Str|Strength):\s*(\d+)/i.test(line)) requirements.str = Number(RegExp.$1);
-        else if (/^(?:Dex|Dexterity):\s*(\d+)/i.test(line)) requirements.dex = Number(RegExp.$1);
-        else if (/^(?:Int|Intelligence):\s*(\d+)/i.test(line)) requirements.int = Number(RegExp.$1);
+        parseInlineRequirements(line, requirements);
+      }
+      continue;
+    }
+    if (sec.every((line) => /^Requires(?::|\s)/i.test(line))) {
+      for (const line of sec) {
+        parseInlineRequirements(line, requirements);
       }
       continue;
     }
 
-    // Properties block detection (weapons/armour/shield/flask)
     const isPropertySection = sec.every((line) =>
-      /^(Quality|Physical Damage|Elemental Damage|Chaos Damage|Critical Hit Chance|Attacks per Second|Weapon Range|Armour|Evasion Rating|Energy Shield|Block Chance|Spirit|Reload Time|Charm Slots|Recovers |Consumes |Charges|Grants Skill|Limited to|Radius):/i.test(
+      /^(Quality(?:\s*\([^)]*\))?|Physical Damage|Elemental Damage|Fire Damage|Cold Damage|Lightning Damage|Chaos Damage|Critical Hit Chance|Attacks per Second|Weapon Range|Armour|Evasion Rating|Energy Shield|Block Chance|Chance to Block|Spirit|Reload Time|Charm Slots|Charges|Grants Skill|Limited to|Radius):/i.test(
         line,
-      ) || /^Requires /i.test(line),
+      ) || /^(Recovers |Consumes |Currently has |Lasts |Requires(?::|\s))/i.test(line),
     );
     if (isPropertySection) {
       for (const line of sec) {
-        let m;
-        if ((m = /^Quality:\s*\+?(\d+)%/i.exec(line))) quality = Number(m[1]);
-        else if ((m = /^Physical Damage:\s*(.+)$/i.exec(line))) {
+        if (/^Requires(?::|\s)/i.test(line)) {
+          parseInlineRequirements(line, requirements);
+        } else if ((m = /^Quality(?:\s*\([^)]*\))?:\s*\+?(\d+)%/i.exec(line))) {
+          quality = Number(m[1]);
+        } else if ((m = /^Physical Damage:\s*(.+)$/i.exec(line))) {
           const val = m[1].replace(/\s*\(augmented\)/gi, '').trim();
           properties.physicalDamage = val;
-          physAvg = parseDamageRanges(val);
+          physAvg += parseDamageRanges(val);
         } else if ((m = /^Elemental Damage:\s*(.+)$/i.exec(line))) {
           const val = m[1].replace(/\s*\(augmented\)/gi, '').trim();
           properties.elementalDamage = val;
-          eleAvg = parseDamageRanges(val);
+          eleAvg += parseDamageRanges(val);
+        } else if ((m = /^Fire Damage:\s*(.+)$/i.exec(line))) {
+          const val = m[1].replace(/\s*\(augmented\)/gi, '').trim();
+          properties.fireDamage = val;
+          eleAvg += parseDamageRanges(val);
+        } else if ((m = /^Cold Damage:\s*(.+)$/i.exec(line))) {
+          const val = m[1].replace(/\s*\(augmented\)/gi, '').trim();
+          properties.coldDamage = val;
+          eleAvg += parseDamageRanges(val);
+        } else if ((m = /^Lightning Damage:\s*(.+)$/i.exec(line))) {
+          const val = m[1].replace(/\s*\(augmented\)/gi, '').trim();
+          properties.lightningDamage = val;
+          eleAvg += parseDamageRanges(val);
         } else if ((m = /^Chaos Damage:\s*(.+)$/i.exec(line))) {
           const val = m[1].replace(/\s*\(augmented\)/gi, '').trim();
           properties.chaosDamage = val;
-          chaosAvg = parseDamageRanges(val);
+          chaosAvg += parseDamageRanges(val);
         } else if ((m = /^Attacks per Second:\s*(\d+(?:\.\d+)?)/i.exec(line))) {
           aps = Number(m[1]);
           properties.attacksPerSecond = aps;
@@ -280,7 +339,7 @@ export function parseClipboardItem(rawText) {
           properties.evasion = Number(m[1]);
         } else if ((m = /^Energy Shield:\s*(\d+)/i.exec(line))) {
           properties.energyShield = Number(m[1]);
-        } else if ((m = /^Block Chance:\s*(\d+)%/i.exec(line))) {
+        } else if ((m = /^(?:Block Chance|Chance to Block):\s*(\d+)%/i.exec(line))) {
           properties.blockChance = Number(m[1]);
         } else if ((m = /^Spirit:\s*(\d+)/i.exec(line))) {
           properties.spirit = Number(m[1]);
@@ -289,23 +348,29 @@ export function parseClipboardItem(rawText) {
       continue;
     }
 
-    // Flavor text / note / guidance lines
     if (sec.every((l) => /^Place into /i.test(l) || /^Right click /i.test(l) || /^Note:/i.test(l))) {
       continue;
     }
 
-    // Mod sections
     for (const line of sec) {
-      if (/^Item Level:\s*(\d+)/i.test(line)) {
-        itemLevel = Number(RegExp.$1);
+      if ((m = /^Item Level:\s*(\d+)/i.exec(line))) {
+        itemLevel = Number(m[1]);
         continue;
       }
-      if (/^Sockets:\s*(.+)$/i.test(line)) {
-        sockets = RegExp.$1.trim();
+      if ((m = /^Sockets:\s*(.+)$/i.exec(line))) {
+        sockets = m[1].trim();
+        continue;
+      }
+      if (/^Requires(?::|\s)/i.test(line)) {
+        parseInlineRequirements(line, requirements);
         continue;
       }
       if (/^Corrupted$/i.test(line)) {
         flags.corrupted = true;
+        continue;
+      }
+      if (/^Desecrated$/i.test(line)) {
+        flags.desecrated = true;
         continue;
       }
       if (/\(fractured\)/i.test(line)) flags.fractured = true;

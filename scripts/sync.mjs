@@ -79,6 +79,7 @@ function writeTextAtomic(filePath, text) {
 async function fetchText(fetchFn, url) {
   const res = await fetchFn(url, {
     headers: { 'User-Agent': 'Poe2BuildnMarket-Sync/0.1' },
+    signal: AbortSignal.timeout(15_000),
   });
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} for ${url}`);
@@ -104,7 +105,8 @@ export async function runSync({
   fs.mkdirSync(genDir, { recursive: true });
 
   const warnings = [];
-  let pobRelease = pobRef;
+  const prevManifest = readJsonIfExists(path.join(dataDir, 'manifest.json'), null);
+  let pobRelease = prevManifest?.pobRelease ?? pobRef;
 
   try {
     const rel = await fetchJson(fetchFn, `https://api.github.com/repos/${POB_REPO}/releases/latest`);
@@ -184,19 +186,25 @@ export async function runSync({
     }
 
     const collected = [];
+    let failedUniqueFiles = 0;
     for (const fileName of uniqueFiles) {
       try {
         const lua = await fetchText(fetchFn, `${rawBase}/src/Data/Uniques/${fileName}`);
         const slot = fileName.replace(/\.lua$/, '');
         collected.push(...parseUniqueFileLua(lua, slot));
       } catch (err) {
+        failedUniqueFiles++;
         warnings.push(`Unique file ${fileName} skipped: ${err.message}`);
       }
     }
     if (!collected.length) throw new Error('Parsed 0 uniques');
-    collected.sort((a, b) => a.name.localeCompare(b.name));
-    uniques = collected;
-    writeJsonAtomic(path.join(genDir, 'uniques.json'), uniques);
+    if (failedUniqueFiles > 0 && uniques.length > 0) {
+      warnings.push(`PoB2 Uniques had ${failedUniqueFiles} failed file(s); kept cached uniques.json`);
+    } else {
+      collected.sort((a, b) => a.name.localeCompare(b.name));
+      uniques = collected;
+      writeJsonAtomic(path.join(genDir, 'uniques.json'), uniques);
+    }
   } catch (err) {
     warnings.push(`PoB2 Uniques failed (kept cached): ${err.message}`);
   }
@@ -204,6 +212,7 @@ export async function runSync({
   // 5. poe.ninja open build-index-state
   logger('[sync] Fetching poe.ninja open index state...');
   let ninjaStats = readJsonIfExists(path.join(genDir, 'ninja-stats.json'), null);
+  let ninjaUpdated = false;
   try {
     const [indexState, buildIndexState] = await Promise.all([
       fetchJson(fetchFn, 'https://poe.ninja/poe2/api/data/index-state'),
@@ -211,6 +220,7 @@ export async function runSync({
     ]);
     ninjaStats = parseNinjaState(indexState, buildIndexState, leagueUrl);
     writeJsonAtomic(path.join(genDir, 'ninja-stats.json'), ninjaStats);
+    ninjaUpdated = true;
   } catch (err) {
     warnings.push(`poe.ninja sync failed (kept cached): ${err.message}`);
   }
@@ -218,12 +228,14 @@ export async function runSync({
   // 6. maxroll.gg/poe2/build-guides
   logger('[sync] Fetching maxroll.gg/poe2/build-guides...');
   let metaGuides = readJsonIfExists(path.join(genDir, 'meta-guides.json'), null);
+  let maxrollUpdated = false;
   try {
     const html = await fetchText(fetchFn, 'https://maxroll.gg/poe2/build-guides');
     const parsedGuides = parseMaxrollHtml(html, classes);
     if (!parsedGuides.length) throw new Error('Maxroll HTML yielded 0 guides');
     metaGuides = parsedGuides;
     writeJsonAtomic(path.join(genDir, 'meta-guides.json'), metaGuides);
+    maxrollUpdated = true;
   } catch (err) {
     warnings.push(`maxroll.gg sync failed (kept cached): ${err.message}`);
   }
@@ -253,12 +265,14 @@ export async function runSync({
   writeJsonAtomic(path.join(dataDir, 'manifest.json'), manifest);
 
   // 7. Render auto-generated skill references (NEVER touching SKILL.md or archetypes.md)
+  const metaFresh = ninjaUpdated || maxrollUpdated;
   for (const cls of classes) {
     const refsDir = path.join(rootDir, '.opencode', 'skills', `poe2-${cls.slug}`, 'references');
     writeTextAtomic(path.join(refsDir, 'ascendancies.md'), renderAscendanciesMd(cls, treeNodes));
-    if (metaGuides || ninjaStats) {
+    const metaFilePath = path.join(refsDir, 'meta.md');
+    if ((metaGuides || ninjaStats) && (metaFresh || !fs.existsSync(metaFilePath))) {
       writeTextAtomic(
-        path.join(refsDir, 'meta.md'),
+        metaFilePath,
         renderMetaMd(cls, metaGuides ?? [], ninjaStats ?? {}, manifest),
       );
     }

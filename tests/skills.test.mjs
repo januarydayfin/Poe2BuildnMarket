@@ -54,7 +54,15 @@ test('poe2-market-gear skill has valid frontmatter, MCP workflow, and teleport s
 
 test('all 10 PoE 2 1.0 class skills have valid SKILL.md and references/{ascendancies,meta,archetypes}.md', () => {
   assert.equal(classes.length, 10);
-  const bannedHallucinations = ['Spirit Charge', 'Affliction', 'Stormbreaker', "Dragon's End", 'chapters 7-8'];
+  const bannedHallucinations = [
+    'Spirit Charge',
+    'Affliction',
+    'Stormbreaker',
+    "Dragon's End",
+    'chapters 7-8',
+    'Galvanic Shards',
+    '`Dart Trap`',
+  ];
 
   for (const cls of classes) {
     const dir = path.join(skillsDir, `poe2-${cls.slug}`);
