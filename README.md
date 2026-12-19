@@ -9,9 +9,9 @@
 
 ## Связанный MCP-сервер для рынка: `poe2-trade-mcp`
 
-Живой поиск лотов, проверка фильтров Trade, просмотр предметов и телепортация по явной команде работают через отдельный частный MCP-сервер:
+Живой поиск лотов, проверка фильтров Trade, просмотр предметов и телепортация по явной команде работают через отдельный опциональный MCP-сервер (репозиторий закрытый, доступ выдаётся отдельно; все 10 классовых скиллов, аудит PoB2/`Ctrl+C`, `lookup` и `sync` работают и без него):
 
-- **Репозиторий MCP:** **[https://github.com/januarydayfin/poe2-trade-mcp](https://github.com/januarydayfin/poe2-trade-mcp)**
+- **Репозиторий MCP:** **[https://github.com/januarydayfin/poe2-trade-mcp](https://github.com/januarydayfin/poe2-trade-mcp)** *(приватный)*
 - **Как устроен:** локальный Node.js MCP-сервер общается с расширением вашего браузера (`Chrome`, `Brave`, `Edge`, `Vivaldi`, `Chromium`) через Native Messaging (`~/.poe2-trade-mcp/chrome.sock` на macOS и Named Pipe `\\.\pipe\poe2-trade-mcp-…` на Windows).
 - **Безопасность:** вход на `pathofexile.com/trade2` и прохождение проверок сайта владелец делает вручную в своём браузере; cookies/пароли/токены агенту не передаются; покупка всегда остаётся за игроком, а `teleport` допустим только после отдельной явной команды на конкретный показанный лот и повторной проверки `check_listing`.
 - **Изоляция:** в `Poe2BuildnMarket` конфиг `opencode.json` (или `.mcp.json`) создаётся **локально внутри папки проекта** командой `npm run configure-mcp` (и добавлен в `.gitignore`), поэтому ни скиллы PoE 2, ни `poe2-trade` не засоряют ваши остальные проекты.
@@ -64,4 +64,8 @@ npm run parse-item -- --file item.txt              # разобрать англ
 npm test                                           # прогнать все тесты
 ```
 
-Проект частный. Не публикуйте его открыто и не коммитьте локальные `opencode.json`, `.mcp.json` и резервные копии `.bak-*`.
+## Источники данных и дисклеймер
+
+- Неофициальный фанатский инструмент сообщества, не аффилирован и не одобрен Grinding Gear Games. Все торговые марки и игровые данные Path of Exile 2 принадлежат Grinding Gear Games.
+- Данные версии 1.0 синхронизируются из открытых источников: [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2), открытого индекса [poe.ninja](https://poe.ninja/poe2/builds) и каталога гайдов [maxroll.gg/poe2](https://maxroll.gg/poe2/build-guides).
+- Локальные конфигурации (`opencode.json`, `.mcp.json`) и резервные копии `.bak-*` игнорируются Git — не отправляйте их в репозиторий.
