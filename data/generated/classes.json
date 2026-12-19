@@ -1,0 +1,229 @@
+[
+  {
+    "slug": "ranger",
+    "name": "Ranger",
+    "baseStr": 7,
+    "baseDex": 15,
+    "baseInt": 7,
+    "ascendancies": [
+      {
+        "id": "Deadeye",
+        "name": "Deadeye",
+        "slug": "deadeye"
+      },
+      {
+        "id": "Pathfinder",
+        "name": "Pathfinder",
+        "slug": "pathfinder"
+      }
+    ]
+  },
+  {
+    "slug": "huntress",
+    "name": "Huntress",
+    "baseStr": 7,
+    "baseDex": 15,
+    "baseInt": 7,
+    "ascendancies": [
+      {
+        "id": "Amazon",
+        "name": "Amazon",
+        "slug": "amazon"
+      },
+      {
+        "id": "Spirit Walker",
+        "name": "Spirit Walker",
+        "slug": "spirit-walker"
+      },
+      {
+        "id": "Ritualist",
+        "name": "Ritualist",
+        "slug": "ritualist"
+      }
+    ]
+  },
+  {
+    "slug": "warrior",
+    "name": "Warrior",
+    "baseStr": 15,
+    "baseDex": 7,
+    "baseInt": 7,
+    "ascendancies": [
+      {
+        "id": "Titan",
+        "name": "Titan",
+        "slug": "titan"
+      },
+      {
+        "id": "Warbringer",
+        "name": "Warbringer",
+        "slug": "warbringer"
+      },
+      {
+        "id": "Smith of Kitava",
+        "name": "Smith of Kitava",
+        "slug": "smith-of-kitava"
+      }
+    ]
+  },
+  {
+    "slug": "duelist",
+    "name": "Duelist",
+    "baseStr": 11,
+    "baseDex": 11,
+    "baseInt": 7,
+    "ascendancies": [
+      {
+        "id": "Master at Arms",
+        "name": "Master at Arms",
+        "slug": "master-at-arms"
+      },
+      {
+        "id": "Knight",
+        "name": "Knight",
+        "slug": "knight"
+      }
+    ]
+  },
+  {
+    "slug": "mercenary",
+    "name": "Mercenary",
+    "baseStr": 11,
+    "baseDex": 11,
+    "baseInt": 7,
+    "ascendancies": [
+      {
+        "id": "Tactician",
+        "name": "Tactician",
+        "slug": "tactician"
+      },
+      {
+        "id": "Witchhunter",
+        "name": "Witchhunter",
+        "slug": "witchhunter"
+      },
+      {
+        "id": "Gemling Legionnaire",
+        "name": "Gemling Legionnaire",
+        "slug": "gemling-legionnaire"
+      }
+    ]
+  },
+  {
+    "slug": "druid",
+    "name": "Druid",
+    "baseStr": 11,
+    "baseDex": 7,
+    "baseInt": 11,
+    "ascendancies": [
+      {
+        "id": "Oracle",
+        "name": "Oracle",
+        "slug": "oracle"
+      },
+      {
+        "id": "Shaman",
+        "name": "Shaman",
+        "slug": "shaman"
+      }
+    ]
+  },
+  {
+    "slug": "witch",
+    "name": "Witch",
+    "baseStr": 7,
+    "baseDex": 7,
+    "baseInt": 15,
+    "ascendancies": [
+      {
+        "id": "Infernalist",
+        "name": "Infernalist",
+        "slug": "infernalist"
+      },
+      {
+        "id": "Blood Mage",
+        "name": "Blood Mage",
+        "slug": "blood-mage"
+      },
+      {
+        "id": "Lich",
+        "name": "Lich",
+        "slug": "lich",
+        "replacedBy": "Abyssal Lich"
+      },
+      {
+        "id": "Abyssal Lich",
+        "name": "Abyssal Lich",
+        "slug": "abyssal-lich",
+        "replaces": "Lich"
+      }
+    ]
+  },
+  {
+    "slug": "sorceress",
+    "name": "Sorceress",
+    "baseStr": 7,
+    "baseDex": 7,
+    "baseInt": 15,
+    "ascendancies": [
+      {
+        "id": "Stormweaver",
+        "name": "Stormweaver",
+        "slug": "stormweaver"
+      },
+      {
+        "id": "Chronomancer",
+        "name": "Chronomancer",
+        "slug": "chronomancer"
+      },
+      {
+        "id": "Disciple of Varashta",
+        "name": "Disciple of Varashta",
+        "slug": "disciple-of-varashta"
+      }
+    ]
+  },
+  {
+    "slug": "shadow",
+    "name": "Shadow",
+    "baseStr": 7,
+    "baseDex": 11,
+    "baseInt": 11,
+    "ascendancies": [
+      {
+        "id": "Assassin",
+        "name": "Assassin",
+        "slug": "assassin"
+      },
+      {
+        "id": "Infiltrator",
+        "name": "Infiltrator",
+        "slug": "infiltrator"
+      }
+    ]
+  },
+  {
+    "slug": "monk",
+    "name": "Monk",
+    "baseStr": 7,
+    "baseDex": 11,
+    "baseInt": 11,
+    "ascendancies": [
+      {
+        "id": "Martial Artist",
+        "name": "Martial Artist",
+        "slug": "martial-artist"
+      },
+      {
+        "id": "Invoker",
+        "name": "Invoker",
+        "slug": "invoker"
+      },
+      {
+        "id": "Acolyte of Chayula",
+        "name": "Acolyte of Chayula",
+        "slug": "acolyte-of-chayula"
+      }
+    ]
+  }
+]

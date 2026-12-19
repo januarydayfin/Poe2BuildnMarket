@@ -1,0 +1,57 @@
+{
+  "leagueName": "Conquerors of Wraeclast",
+  "leagueUrl": "conquerorsofwraeclast",
+  "totalBuilds": 124006,
+  "topAscendancies": [
+    {
+      "name": "Master at Arms",
+      "percentage": 23.05,
+      "trend": 1
+    },
+    {
+      "name": "Acolyte of Chayula",
+      "percentage": 13.44,
+      "trend": 1
+    },
+    {
+      "name": "Infiltrator",
+      "percentage": 9.99,
+      "trend": -1
+    },
+    {
+      "name": "Deadeye",
+      "percentage": 6.31,
+      "trend": -1
+    },
+    {
+      "name": "Infernalist",
+      "percentage": 5.97,
+      "trend": -1
+    },
+    {
+      "name": "Gemling Legionnaire",
+      "percentage": 5.61,
+      "trend": 1
+    },
+    {
+      "name": "Assassin",
+      "percentage": 4.48,
+      "trend": -1
+    },
+    {
+      "name": "Titan",
+      "percentage": 4.12,
+      "trend": 1
+    },
+    {
+      "name": "Blood Mage",
+      "percentage": 2.97,
+      "trend": 1
+    },
+    {
+      "name": "Knight",
+      "percentage": 2.69,
+      "trend": 1
+    }
+  ]
+}

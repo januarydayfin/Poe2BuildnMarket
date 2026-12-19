@@ -1,0 +1,578 @@
+[
+  {
+    "title": "The Dagger Shadow Leveling Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+    "classSlug": "shadow",
+    "ascendancy": null,
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "ZIGGYD",
+    "updated": "Dec 19, 2026"
+  },
+  {
+    "title": "Freezing Trap Infiltrator",
+    "url": "https://maxroll.gg/poe2/build-guides/freezing-trap-infiltrator",
+    "classSlug": "shadow",
+    "ascendancy": "Infiltrator",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "crimson",
+    "updated": "Dec 19, 2026"
+  },
+  {
+    "title": "Thorns Ritualist Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist",
+    "classSlug": "huntress",
+    "ascendancy": "Ritualist",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "shayd",
+    "updated": "Dec 19, 2026"
+  },
+  {
+    "title": "Minion Army Spirit Walker Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide",
+    "classSlug": "huntress",
+    "ascendancy": "Spirit Walker",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Lightning Arrow Deadeye Leveling Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye-leveling-build-guide",
+    "classSlug": "ranger",
+    "ascendancy": "Deadeye",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "havoc",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Essence Drain Lich Leveling Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide",
+    "classSlug": "witch",
+    "ascendancy": "Lich",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "havoc",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Lightning Minion Shaman Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-shaman-build-guide",
+    "classSlug": "druid",
+    "ascendancy": "Shaman",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Minion Army Shaman Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/minion-army-shaman-build-guide",
+    "classSlug": "druid",
+    "ascendancy": "Shaman",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Shrapnel and Dart Trap Infiltrator Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/shrapnel-and-dart-trap-infiltrator-build-guide",
+    "classSlug": "shadow",
+    "ascendancy": "Infiltrator",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "goratha",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Earthshatter Titan Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/earthshatter-titan-build-guide",
+    "classSlug": "warrior",
+    "ascendancy": "Titan",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Endgame"
+    ],
+    "author": "Palsteron",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Minion Army Lich Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/minion-army-lich-build-guide",
+    "classSlug": "witch",
+    "ascendancy": "Lich",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Minion Army Infernalist Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide",
+    "classSlug": "witch",
+    "ascendancy": "Infernalist",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Earthquake Titan Twink Leveling Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/earthquake-titan-twink-leveling-guide",
+    "classSlug": "warrior",
+    "ascendancy": "Titan",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Twink Leveling"
+    ],
+    "author": "Palsteron",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Minion Army Acolyte of Chayula Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
+    "classSlug": "monk",
+    "ascendancy": "Acolyte of Chayula",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Disciple of Varashta Minion Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide",
+    "classSlug": "sorceress",
+    "ascendancy": "Disciple of Varashta",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Grenade Mercenary Leveling Guide - Witchhunter, Tactician and Gemling Legionnaire",
+    "url": "https://maxroll.gg/poe2/build-guides/grenade-mercenary-leveling-guide",
+    "classSlug": "mercenary",
+    "ascendancy": "Tactician",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "ZIGGYD",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Lightning Arrow Deadeye Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye",
+    "classSlug": "ranger",
+    "ascendancy": "Deadeye",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "Crouching_Tuna",
+    "updated": "Dec 18, 2026"
+  },
+  {
+    "title": "Lightning Spear Amazon Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon",
+    "classSlug": "huntress",
+    "ascendancy": "Amazon",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "Crouching_Tuna",
+    "updated": "Dec 17, 2026"
+  },
+  {
+    "title": "Permafrost Bolt Witchhunter Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide",
+    "classSlug": "mercenary",
+    "ascendancy": "Witchhunter",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "aer0",
+    "updated": "Dec 17, 2026"
+  },
+  {
+    "title": "Lightning Minion Lich Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/storm-mage-lich-build-guide",
+    "classSlug": "witch",
+    "ascendancy": "Lich",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 17, 2026"
+  },
+  {
+    "title": "Shield Wall Titan Endgame Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/shield-wall-titan-endgame-build-guide",
+    "classSlug": "warrior",
+    "ascendancy": "Titan",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Endgame"
+    ],
+    "author": "carn",
+    "updated": "Dec 17, 2026"
+  },
+  {
+    "title": "Shield Wall Warbringer Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide",
+    "classSlug": "warrior",
+    "ascendancy": "Warbringer",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "carn",
+    "updated": "Dec 17, 2026"
+  },
+  {
+    "title": "Lightning Minion Acolyte of Chayula Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
+    "classSlug": "monk",
+    "ascendancy": "Acolyte of Chayula",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "helmbreaker",
+    "updated": "Dec 17, 2026"
+  },
+  {
+    "title": "Stormblast Bolts Tactician Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/stormblast-bolts-tactician",
+    "classSlug": "mercenary",
+    "ascendancy": "Tactician",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "cptngarbage",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "Poisonburst Arrow Acolyte of Chayula",
+    "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide",
+    "classSlug": "monk",
+    "ascendancy": "Acolyte of Chayula",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Endgame",
+      "Leveling"
+    ],
+    "author": "goratha",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "Eviscerate Master at Arms Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide",
+    "classSlug": "duelist",
+    "ascendancy": "Master at Arms",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "carn",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "Sandblast Knight Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/sandstorm-knight-build-guide",
+    "classSlug": "duelist",
+    "ascendancy": "Knight",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Endgame"
+    ],
+    "author": "dr3adful",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "Boneshatter Warbringer Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/boneshatter-warbringer-leveling-guide",
+    "classSlug": "warrior",
+    "ascendancy": "Warbringer",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "cptngarbage",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "Boneshatter Titan Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide",
+    "classSlug": "warrior",
+    "ascendancy": "Titan",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "cptngarbage",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "The Spear Huntress Leveling Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/spear-huntress-leveling-guide",
+    "classSlug": "huntress",
+    "ascendancy": null,
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "ZIGGYD",
+    "updated": "Dec 16, 2026"
+  },
+  {
+    "title": "Ice Shot Deadeye Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
+    "classSlug": "ranger",
+    "ascendancy": "Deadeye",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "aer0",
+    "updated": "Dec 15, 2026"
+  },
+  {
+    "title": "Poisonburst Arrow Pathfinder Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder",
+    "classSlug": "ranger",
+    "ascendancy": "Pathfinder",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "Crouching_Tuna",
+    "updated": "Dec 14, 2026"
+  },
+  {
+    "title": "Disciple of Varashta Plant Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-plant-build-guide",
+    "classSlug": "sorceress",
+    "ascendancy": "Disciple of Varashta",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Endgame",
+      "Leveling"
+    ],
+    "author": "goratha",
+    "updated": "Dec 14, 2026"
+  },
+  {
+    "title": "Frostbolt Cast On Crit Comet Oracle Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
+    "classSlug": "druid",
+    "ascendancy": "Oracle",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "zen_m",
+    "updated": "Dec 13, 2026"
+  },
+  {
+    "title": "Falling Thunder Martial Artist Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
+    "classSlug": "monk",
+    "ascendancy": "Martial Artist",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "milkybk",
+    "updated": "Dec 13, 2026"
+  },
+  {
+    "title": "The Shapeshift Druid Leveling Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/the-shapeshift-druid-leveling-guide",
+    "classSlug": "druid",
+    "ascendancy": "Shaman",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "ZIGGYD",
+    "updated": "Dec 11, 2026"
+  },
+  {
+    "title": "Hollow Focus Storm Wave Martial Artist Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
+    "classSlug": "monk",
+    "ascendancy": "Martial Artist",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "Endgame",
+      "Leveling"
+    ],
+    "author": "goratha",
+    "updated": "Dec 11, 2026"
+  },
+  {
+    "title": "Lunar Assault Werewolf Oracle Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/lunar-assault-werewolf-oracle-build-guide",
+    "classSlug": "druid",
+    "ascendancy": "Oracle",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "zen_m",
+    "updated": "Dec 11, 2026"
+  },
+  {
+    "title": "Walking Calamity Shaman Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/walking-calamity-shaman-build-guide",
+    "classSlug": "druid",
+    "ascendancy": "Shaman",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "cptngarbage",
+    "updated": "Dec 11, 2026"
+  },
+  {
+    "title": "Ice Shot Amazon Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/ice-shot-amazon-build-guide",
+    "classSlug": "huntress",
+    "ascendancy": "Amazon",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "aer0",
+    "updated": "Dec 11, 2026"
+  },
+  {
+    "title": "Glacial Lance Deadeye Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
+    "classSlug": "ranger",
+    "ascendancy": "Deadeye",
+    "patch": "Conquerors of Wraeclast 1.0",
+    "isCurrent10": true,
+    "tags": [
+      "League Starter"
+    ],
+    "author": "aer0",
+    "updated": "Dec 11, 2026"
+  },
+  {
+    "title": "Essence Drain Lich Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide",
+    "classSlug": "witch",
+    "ascendancy": "Lich",
+    "patch": "0.5.5 The Forbidden Rites",
+    "isCurrent10": false,
+    "tags": [
+      "Endgame",
+      "Leveling"
+    ],
+    "author": "havoc",
+    "updated": "Sep 4, 2026"
+  },
+  {
+    "title": "Storm Wave Monk Leveling Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/storm-wave-monk-leveling-build-guide",
+    "classSlug": "monk",
+    "ascendancy": null,
+    "patch": "0.5.5 The Forbidden Rites",
+    "isCurrent10": false,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "havoc",
+    "updated": "Sep 4, 2026"
+  },
+  {
+    "title": "Glacial Cascade Monk Leveling Build Guide",
+    "url": "https://maxroll.gg/poe2/build-guides/glacial-cascade-monk-leveling-build-guide",
+    "classSlug": "monk",
+    "ascendancy": null,
+    "patch": "0.5.5 The Forbidden Rites",
+    "isCurrent10": false,
+    "tags": [
+      "Leveling"
+    ],
+    "author": "havoc",
+    "updated": "Sep 4, 2026"
+  }
+]

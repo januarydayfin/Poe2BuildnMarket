@@ -1,0 +1,20 @@
+{
+  "syncedAt": "2026-12-19",
+  "pobRef": "dev",
+  "pobRelease": "v0.26.0",
+  "league": "Conquerors of Wraeclast",
+  "leagueUrl": "conquerorsofwraeclast",
+  "counts": {
+    "classes": 10,
+    "ascendancies": 27,
+    "treeNodes": 5443,
+    "gems": 1243,
+    "spiritGems": 165,
+    "supportGems": 657,
+    "tradeStats": 9315,
+    "uniques": 435,
+    "metaGuides": 44,
+    "metaGuides10": 41
+  },
+  "warnings": []
+}
