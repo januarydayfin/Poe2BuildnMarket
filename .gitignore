@@ -3,3 +3,8 @@ node_modules/
 *.log
 .tmp/
 .superpowers/
+/opencode.json
+/.mcp.json
+/.agents/mcp_config.json
+*.bak-*
+*.tmp-*

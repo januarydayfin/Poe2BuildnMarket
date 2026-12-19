@@ -5,8 +5,8 @@
       "poe2-trade": {
         "type": "local",
         "command": [
-          "/opt/homebrew/Cellar/node/26.0.0/bin/node",
-          "/Users/krayman/Project/poe2-trade-mcp/dist/main.js"
+          "/ABS/PATH/TO/node",
+          "/ABS/PATH/TO/poe2-trade-mcp/dist/main.js"
         ],
         "environment": {
           "POE2_BROWSER": "extension"

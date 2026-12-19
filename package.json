@@ -6,6 +6,7 @@
   "description": "Isolated OpenCode workspace for Path of Exile 2 (1.0) build planning, character auditing, and market search via poe2-trade MCP",
   "scripts": {
     "sync": "node scripts/sync.mjs",
+    "configure-mcp": "node scripts/configure-mcp.mjs",
     "decode-pob": "node scripts/decode-pob.mjs",
     "parse-item": "node scripts/parse-item.mjs",
     "lookup": "node scripts/lookup.mjs",
